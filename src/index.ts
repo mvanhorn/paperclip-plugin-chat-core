@@ -23,23 +23,18 @@ export type {
   EscalationRespondedEvent,
   EscalationTimedOutEvent,
   EscalationResolvedEvent,
-} from "./escalation/escalation-events.js";
+} from "./escalation-types.js";
 
-export { EscalationManager } from "./escalation/escalation-manager.js";
-export type { PluginContext } from "./escalation/escalation-manager.js";
+export type {
+  ChatSession,
+  RoutingDecision,
+  HandoffEvent,
+  HandoffResult,
+} from "./session-types.js";
 
-export { TimeoutScheduler } from "./escalation/timeout-scheduler.js";
-
-export type { AgentSession } from "./multi-agent/session-registry.js";
-export { SessionRegistry } from "./multi-agent/session-registry.js";
-
-export type { RoutingDecision } from "./multi-agent/message-router.js";
-export { MessageRouter } from "./multi-agent/message-router.js";
-
-export type { HandoffEvent, HandoffResult } from "./multi-agent/handoff-protocol.js";
-export { HandoffProtocol } from "./multi-agent/handoff-protocol.js";
-
-export { OutputSequencer } from "./multi-agent/output-sequencer.js";
-
-export type { ConversationLoop } from "./multi-agent/conversation-loop.js";
-export { ConversationOrchestrator } from "./multi-agent/conversation-loop.js";
+export type {
+  ConversationLoop,
+  WatchCondition,
+  WorkflowCommand,
+  WorkflowStep,
+} from "./conversation-types.js";

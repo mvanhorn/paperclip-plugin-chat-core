@@ -1,4 +1,4 @@
-import type { ThreadMessage } from "../types.js";
+import type { ThreadMessage } from "./types.js";
 
 export type EscalationReason =
   | "low_confidence"
